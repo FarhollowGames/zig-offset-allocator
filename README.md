@@ -1,6 +1,6 @@
 # zig-offset-allocator
 
-Ported from OffsetAllocator (`3610a73`) · Zig 0.17.0 · [status](STATUS.md)
+Ported from OffsetAllocator (`3610a73`) · Zig 0.17.1 · [status](STATUS.md)
 
 This port is not affiliated with or reviewed by the original authors. Its
 code was written with AI assistance for Farhollow Games, and is only machine
@@ -33,10 +33,10 @@ and links no libc or libc++. The original is listed under
 ## Install
 
 ```sh
-zig fetch --save git+https://github.com/farhollowgames/zig-offset-allocator#v0.1.3
+zig fetch --save git+https://github.com/farhollowgames/zig-offset-allocator#v0.1.4
 ```
 
-`v0.1.3` is the latest release. The package needs Zig 0.17.0.
+`v0.1.4` is the latest release. The package needs Zig 0.17.1.
 
 In `build.zig`:
 
